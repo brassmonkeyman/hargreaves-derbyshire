@@ -32,6 +32,33 @@ RewriteRule ^ https://%{{HTTP_HOST}}%{{REQUEST_URI}} [L,R=301]
 <IfModule mod_headers.c>
 Header always set Strict-Transport-Security "max-age=31536000"
 </IfModule>
+
+# The new site's home page is index.html. WordPress's index.php is still on
+# the server, so make sure index.html is the one served.
+DirectoryIndex index.html index.php
+
+# Old WordPress page addresses: send each one, with or without its final
+# slash, to the new page that covers it.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^contact/?$ https://%{{HTTP_HOST}}/about-contact.html [L,R=301]
+RewriteRule ^our-clients/?$ https://%{{HTTP_HOST}}/about-contact.html [L,R=301]
+RewriteRule ^drawing-office/?$ https://%{{HTTP_HOST}}/drawing-office.html [L,R=301]
+RewriteRule ^land-division/?$ https://%{{HTTP_HOST}}/drawing-office.html [L,R=301]
+RewriteRule ^fire-hydrant-testing/?$ https://%{{HTTP_HOST}}/fire-hydrant-testing.html [L,R=301]
+RewriteRule ^uk-fire-hydrant-testing-service/?$ https://%{{HTTP_HOST}}/fire-hydrant-testing.html [L,R=301]
+RewriteRule ^fire-hydrant-testing-examinations/?$ https://%{{HTTP_HOST}}/fire-hydrant-testing.html [L,R=301]
+RewriteRule ^fire-hydrant-benefits/?$ https://%{{HTTP_HOST}}/fire-hydrant-testing.html [L,R=301]
+RewriteRule ^hydrant-signage-and-remedial-works/?$ https://%{{HTTP_HOST}}/fire-hydrant-testing.html [L,R=301]
+RewriteRule ^underground-leak-detection/?$ https://%{{HTTP_HOST}}/underground-leak-detection.html [L,R=301]
+RewriteRule ^lightning-conductor-testing/?$ https://%{{HTTP_HOST}}/lightning-conductor-testing.html [L,R=301]
+RewriteRule ^thermographic-inspections/?$ https://%{{HTTP_HOST}}/thermal-imaging.html [L,R=301]
+RewriteRule ^privacy-policy/?$ https://%{{HTTP_HOST}}/privacy-policy.html [L,R=301]
+RewriteRule ^other-land-and-electrical-services/?$ https://%{{HTTP_HOST}}/ [L,R=301]
+RewriteRule ^terms-and-conditions/?$ https://%{{HTTP_HOST}}/ [L,R=301]
+RewriteRule ^electrical-equipment-testing/?$ https://%{{HTTP_HOST}}/electrical-equipment-testing.html [L,R=301]
+RewriteRule ^electrical-load-monitoring/?$ https://%{{HTTP_HOST}}/electrical-equipment-testing.html [L,R=301]
+</IfModule>
 {END}
 """
 
