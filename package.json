@@ -2,7 +2,7 @@
   "name": "derbyshire-fire-and-safety-site",
   "private": true,
   "type": "module",
-  "description": "Derbyshire Fire & Safety website, built with Eleventy from the Coastline Safety Services design system",
+  "description": "Derbyshire Fire & Safety website, built with Eleventy from the Hargreaves Utility Group design system",
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve"

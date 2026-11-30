@@ -2,7 +2,7 @@
 
 Website for Derbyshire Fire & Safety: fire hydrant testing, lightning conductor testing, thermal imaging, electrical equipment testing, underground leak detection and drawing office services for industrial, commercial, educational and healthcare premises across Derbyshire and the eight surrounding counties. A Hargreaves Utility Group company. It replaces the WordPress site at derbyshirefireandsafety.org.uk.
 
-Built with [Eleventy](https://www.11ty.dev/) from the Coastline Safety Services design system (in the `hargreaves-coastline` repository, `design-system/`): the same layout, components and class names, with the colours of the Derbyshire Fire & Safety crest and its own content.
+Built with [Eleventy](https://www.11ty.dev/) from the Hargreaves Utility Group design system (in the `hargreaves-group` repository, `design-system/`): the same layout, components and class names, with the colours of the Derbyshire Fire & Safety crest and its own content.
 
 - Preview (GitHub Pages): https://brassmonkeyman.github.io/hargreaves-derbyshire/
 - Live site: https://derbyshirefireandsafety.org.uk/ (not connected yet: see "Going live" below)
