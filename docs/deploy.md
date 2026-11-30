@@ -67,13 +67,17 @@ files such as the layout, `site.json`, `README.md` and `docs/` are never uploade
 The workflow also stores a small file `.ftp-deploy-sync-state.json` on the server so
 it can upload only what changed next time. Leave it there.
 
-## HTTPS redirect and HSTS (`.htaccess`)
+## HTTPS, old-address redirects and HSTS (`.htaccess`)
 
 Each deploy also manages the server's `.htaccess` file, which:
 
 - redirects every `http://` address to the same `https://` address (permanent, 301)
 - sends a `Strict-Transport-Security` (HSTS) header, so browsers always use https
   for this site for a year (subdomains are not included)
+- serves `index.html` ahead of WordPress's `index.php` as the home page
+- permanently redirects (301) the old WordPress page addresses, such as `/contact/`
+  and `/thermographic-inspections/`, to the new pages that cover them, so links
+  and search results keep working. The list is in `.github/scripts/merge_htaccess.py`.
 
 It does not replace the server's file. It downloads the existing `.htaccess`, puts
 these rules in a section marked `# BEGIN Derbyshire Fire & Safety` ...
