@@ -1,7 +1,7 @@
 :root {
   /* Derbyshire Fire & Safety colours, from the company crest: crimson, black and gold.
-     Layout and components come from the Coastline Safety Services design system
-     (hargreaves-coastline/design-system); only these change. */
+     Layout and components come from the group design system
+     (hargreaves-group/design-system); only these change. */
   --charcoal: #222222;     /* crest black: headings, menu text, dark bands */
   --brand: #c80c28;        /* crest crimson: card edges, ticks, underlines (5.9:1 on white) */
   --brand-dark: #b00a24;   /* text-safe crimson: links and buttons (7.2:1 on white, white text 7.2:1) */
